@@ -12,8 +12,8 @@ In questo progetto abbiamo avviato tre Threads chiamati **TIC** **TAC** **TOE**
 
 * Attraverso il Costruttore della classe RUNNABLE si possono passare dei valori 
 
-* Una volta eseguiti i Threads sono indipendenti*
+* Una volta eseguiti i Threads sono indipendenti
  
-* In questo progetto il Main è stato definito come un Thread e come tale può terminare prima degli altri
+* Il Main è stato definito come un Thread e come tale può terminare prima degli altri
 
  
