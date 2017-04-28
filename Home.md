@@ -1,10 +1,10 @@
 # Esito Finale Progetto
 
-**ScreenShot Sbagliato**
+**Screenshot Sbagliato**
 
 ![](https://github.com/Francesco-Criniti-JCMaxwell-4BI/MultiThreading-1/blob/master/Cattura%20Sbagliato.PNG)
 
-**ScreenShot Giusto**
+**Screenshot Giusto**
 
 ![](https://github.com/Francesco-Criniti-JCMaxwell-4BI/MultiThreading-1/blob/master/cattura%20giusto.PNG)
 
