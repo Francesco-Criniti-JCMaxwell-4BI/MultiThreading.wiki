@@ -1,0 +1,1 @@
+Monitor: è un oggetto della classe schermo, nel quale i Threads devono accedere per compiere delle azioni, grazie all'attributo Syncronized i threads accederanno uno alla volta.
